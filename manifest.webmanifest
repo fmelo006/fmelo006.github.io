@@ -1,0 +1,11 @@
+{
+  "name": "Starfall Observatory",
+  "short_name": "Starfall",
+  "description": "Browser-first, evidence-oriented software governance and maintenance analysis.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#2f6fa8",
+  "lang": "en"
+}

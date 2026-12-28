@@ -1,17 +1,338 @@
 <!doctype html>
-<html lang="pt-BR">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Análise de repositórios orientada a evidências."><title>Starfall Observatory — Seeing beyond GitHub stars</title>  <script type="module" crossorigin src="./assets/index-DLXFjuBt.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DlI16QLL.css">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Starfall Observatory — browser-first, evidence-oriented software governance and maintenance analysis.">
+  <meta name="theme-color" content="#f6f8fb">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <title>Starfall Observatory — Evidence that cuts through</title>
+  <script type="module" crossorigin src="./assets/index-CTKZcxBa.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BdeY-HpW.css">
 </head>
 <body>
-  <header><a class="brand" href="#top"><span class="mark">✦</span><span>STARFALL <b>OBSERVATORY</b></span></a><nav><a href="#method">Metodologia</a><a href="#results">Relatórios</a><a href="#privacy">Privacidade</a></nav></header>
-  <main id="top">
-    <section class="hero"><div><p class="eyebrow">01 — BROWSER-FIRST REPOSITORY INTELLIGENCE</p><h1>Seeing beyond<br><em>GitHub stars.</em></h1><p class="lede">Inventário completo, conclusões rastreáveis e limites explícitos. Seu repositório é analisado estaticamente no navegador — nunca executado.</p><div class="input-row"><label class="sr-only" for="repo-url">URL do GitHub</label><input id="repo-url" type="url" placeholder="https://github.com/owner/repository"><button id="run" class="primary">Quick Analysis →</button></div><div class="actions"><button id="example" class="secondary">Try an Example</button><label class="file-button">Analyze local folder<input id="folder-input" type="file" webkitdirectory multiple></label></div><details class="token"><summary>GitHub token temporário (opcional)</summary><label class="sr-only" for="token">GitHub token</label><input id="token" type="password" autocomplete="off" placeholder="github_pat_…"><p class="fine">Usado apenas nesta requisição; não é persistido.</p></details><p class="fine">Repositórios públicos · nenhuma conta necessária · código nunca executado</p></div><aside class="instrument"><span class="instrument-label">OBSERVATION SCOPE</span><strong>15</strong><span>report modules</span><div class="rule"></div><strong>0</strong><span>code executed</span><div class="rule"></div><strong>100%</strong><span>evidence referenced</span></aside></section>
-    <section id="modules-section" class="setup"><div><p class="eyebrow">ESCOPO DA ANÁLISE</p><h2>Inventário completo, análise filtrável.</h2><div id="scopes" class="scope-list"><label class="check"><input type="checkbox" value="all" checked>Repositório completo</label><label class="check"><input type="checkbox" value="python">Arquivos Python</label><label class="check"><input type="checkbox" value="dependencies">Dependências</label><label class="check"><input type="checkbox" value="documentation">Documentação</label><label class="check"><input type="checkbox" value="skills">Skills e agentes</label><label class="check"><input type="checkbox" value="llm">Configurações de LLM</label><label class="check"><input type="checkbox" value="cicd">CI/CD</label><label class="check"><input type="checkbox" value="tests">Testes</label><label class="check"><input type="checkbox" value="releases">Releases</label><label class="check"><input type="checkbox" value="governance">Governança</label></div></div><div><p class="eyebrow">MÓDULOS DO RELATÓRIO</p><h2>Selecione antes da análise ou do PDF.</h2><div id="modules" class="check-grid"></div></div></section>
-    <section class="run-panel"><div class="status-row"><span id="status" data-state="idle">Aguardando um repositório ou fixture controlada.</span><button id="cancel" class="danger" disabled>Cancelar</button></div><progress id="progress" max="100" value="0"></progress><p class="fine">A barra avança apenas quando uma etapa real informa progresso.</p></section>
-    <section id="results" hidden><div id="inventory"></div><div class="section-head"><div><p class="eyebrow">03 — EVIDENCE REPORTS</p><h2>Resultados progressivos</h2></div></div><div id="module-results" class="report-grid"></div><div id="export-bar" class="export-bar" hidden><button id="pdf" class="primary">Download PDF</button><button id="json" class="secondary">Export JSON</button><button id="save" class="secondary">Salvar histórico local</button></div></section>
-    <section id="method" class="method"><p class="eyebrow">04 — METODOLOGIA</p><h2>Cinco motores, uma cadeia de evidência.</h2><div class="engine-grid"><article><b>01</b><h3>Evidence</h3><p>Inventaria e normaliza.</p></article><article><b>02</b><h3>Correlation</h3><p>Aplica regras determinísticas.</p></article><article><b>03</b><h3>Hypothesis</h3><p>Expõe limites e contraprovas.</p></article><article><b>04</b><h3>Timeline</h3><p>Preserva snapshots opt-in.</p></article><article><b>05</b><h3>Report</h3><p>Gera JSON e PDF localmente.</p></article></div></section>
-    <section id="privacy" class="request"><div><p class="eyebrow">05 — PRIVACIDADE E INTEGRAÇÕES</p><h2>Consultas públicas, sem envio de código.</h2><p>A API Starfall só recebe identificadores públicos digitados por você. Arquivos, tokens GitHub, listas privadas, e-mail e código-fonte nunca são enviados.</p><p>Solicitações de relatório personalizadas estão indisponíveis no Worker; relatórios gratuitos podem ser exportados localmente em PDF/JSON.</p><div class="cross-links"><p class="eyebrow">3LOWBALL · PYTHON ENGINEERING</p><a href="https://graomelo.github.io/3lowball-arena/#arena" target="_blank" rel="noopener noreferrer">Explore 3lowball</a><a href="https://graomelo.github.io/3lowball-arena/#compatibility-league" target="_blank" rel="noopener noreferrer">Python Compatibility</a><a href="https://graomelo.github.io/3lowball-arena/#arena" target="_blank" rel="noopener noreferrer">Modernization Analysis</a><a href="https://graomelo.github.io/3lowball-arena/#compute" target="_blank" rel="noopener noreferrer">Performance Engineering</a></div></div><div class="api-panel"><button id="api-capabilities" class="secondary">Verificar capacidades da API</button><p id="api-status" role="status">Nenhuma chamada feita.</p><div id="api-capabilities-data"></div><div class="api-query"><p class="eyebrow">METADADOS DE REPOSITÓRIO PÚBLICO</p><p>Usa somente a URL pública informada acima; não envia arquivos.</p><button id="api-metadata" class="secondary" disabled>Consultar metadados via Worker</button><div id="api-metadata-result" aria-live="polite"></div></div><form id="api-advisory"><p class="eyebrow">CONSULTA OSV OPCIONAL</p><label>Ecossistema<select name="ecosystem"><option>PyPI</option><option>npm</option><option>Go</option><option>crates.io</option><option>Maven</option><option>NuGet</option><option>RubyGems</option><option>Packagist</option><option>Pub</option></select></label><label>Pacote público<input name="name" maxlength="160" required></label><label>Versão<input name="version" maxlength="100" required></label><label class="consent"><input type="checkbox" required> Confirmo que esta coordenada de dependência é pública e quero consultar o serviço.</label><button class="secondary" disabled>Consultar avisos</button></form><div id="api-results" aria-live="polite"></div></div></section>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#/index" aria-label="Starfall Observatory home"><span class="mark" aria-hidden="true">✦</span><span>STARFALL <b>OBSERVATORY</b></span></a>
+    <nav aria-label="Primary">
+      <a href="#/index" data-route="index">Index</a>
+      <a href="#/field-notes" data-route="field-notes">Field Notes</a>
+      <a href="#/requests" data-route="requests">Requests</a>
+      <a href="#/signals" data-route="signals">Signals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+    
+  </header>
+
+  <main id="main">
+    <section class="area" data-area="index">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">01 — BROWSER-FIRST SOFTWARE EVIDENCE</p>
+          <h1>Evidence that<br><em>cuts through.</em></h1>
+          <p class="lede">Starfall Observatory turns visible repository facts into traceable, defensive software intelligence. The analysis runs in your browser. Repository code is never executed, installed or uploaded.</p>
+          <div class="actions">
+            <button id="example" class="primary" type="button">Try an Example</button>
+            <button id="quick-start" class="secondary" type="button">Quick Analysis</button>
+            <button id="historical-start" class="secondary" type="button">Historical Analysis</button>
+          </div>
+          <p class="fine">Public GitHub repositories, a local folder, or a Starfall snapshot. No account required for local analysis.</p>
+        </div>
+        <aside class="instrument" aria-label="Static scope">
+          <span class="instrument-label">OBSERVATION SCOPE</span>
+          <strong>15</strong><span>report modules</span>
+          <div class="rule"></div>
+          <strong>0</strong><span>lines of code executed</span>
+          <div class="rule"></div>
+          <strong>0</strong><span>bytes of source stored remotely</span>
+        </aside>
+      </div>
+
+      <div class="workbench" id="workbench">
+        <div class="workbench-head">
+          <div>
+            <p class="eyebrow">ANALYSIS WORKBENCH</p>
+            <h2>Choose how to observe.</h2>
+          </div>
+          <fieldset class="mode-switch" aria-label="Analysis mode">
+            <label><input type="radio" name="analysis-mode" value="quick" checked> Quick</label>
+            <label><input type="radio" name="analysis-mode" value="custom"> Custom</label>
+            <label><input type="radio" name="analysis-mode" value="historical"> Historical</label>
+          </fieldset>
+        </div>
+
+        <div class="setup">
+          <div class="setup-inputs">
+            <label class="field-label" for="repo-url">Public GitHub repository</label>
+            <div class="input-row">
+              <input id="repo-url" type="url" placeholder="https://github.com/owner/repository" autocomplete="off">
+              <button id="run" class="primary" type="button">Analyze repository</button>
+            </div>
+            <div class="actions">
+              <label class="file-button">Analyze local folder<input id="folder-input" type="file" webkitdirectory multiple></label>
+              <label class="file-button">Import snapshot JSON<input id="snapshot-input" type="file" accept="application/json,.json"></label>
+            </div>
+            <details class="token">
+              <summary>GitHub temporary token (optional; held in memory only)</summary>
+              <label class="sr-only" for="token">GitHub token</label>
+              <input id="token" type="password" autocomplete="off" placeholder="github_pat_…">
+              <p class="fine">Used only for GitHub API requests in this tab. It is never persisted or sent to the Starfall Worker.</p>
+            </details>
+            <p class="fine">Browser budget: up to 250 supported text files, 3 MB total, 250 KB per file. Files outside the budget are reported as not evaluated.</p>
+          </div>
+
+          <div class="setup-scope">
+            <details open>
+              <summary>Observation scope</summary>
+              <div id="scopes" class="scope-list" aria-label="Observation scope">
+                <label class="check"><input type="checkbox" value="all" checked> Full repository</label>
+                <label class="check"><input type="checkbox" value="python"> Python files</label>
+                <label class="check"><input type="checkbox" value="dependencies"> Dependencies</label>
+                <label class="check"><input type="checkbox" value="documentation"> Documentation</label>
+                <label class="check"><input type="checkbox" value="skills"> Skills and agents</label>
+                <label class="check"><input type="checkbox" value="llm"> LLM configurations</label>
+                <label class="check"><input type="checkbox" value="cicd"> CI/CD</label>
+                <label class="check"><input type="checkbox" value="tests"> Tests</label>
+                <label class="check"><input type="checkbox" value="releases"> Releases</label>
+                <label class="check"><input type="checkbox" value="governance"> Governance</label>
+              </div>
+            </details>
+            <details id="module-details">
+              <summary>Report modules <span id="module-count" class="muted"></span></summary>
+              <div id="modules" class="check-grid"></div>
+            </details>
+          </div>
+        </div>
+
+        <div class="run-panel">
+          <div class="status-row">
+            <span id="status" role="status" data-state="idle">Waiting for a repository, local folder or snapshot.</span>
+            <button id="cancel" class="danger" type="button" disabled>Cancel</button>
+          </div>
+          <progress id="progress" max="100" value="0"></progress>
+          <p class="fine">Progress reflects reported stages only. Partial results remain visible after cancellation.</p>
+        </div>
+      </div>
+
+      <section class="index-section" aria-labelledby="catalog-title">
+        <div class="section-head">
+          <div><p class="eyebrow">REPORT CATALOG</p><h2 id="catalog-title">Fifteen questions, one evidence chain.</h2></div>
+        </div>
+        <div id="catalog" class="catalog-grid"></div>
+      </section>
+
+      <section class="index-section" aria-labelledby="stats-title">
+        <div class="section-head">
+          <div><p class="eyebrow">PUBLIC STATISTICS</p><h2 id="stats-title">No public dataset connected yet.</h2></div>
+          <span class="badge not-assessed">NOT COLLECTED</span>
+        </div>
+        <p class="muted">These counters describe only explicitly authorized public Starfall data. They do not count private local analyses. A zero here means no public records have been loaded, not that no analysis exists.</p>
+        <div class="metrics" id="public-stats">
+          <div><strong>0</strong><span>unique public projects</span></div>
+          <div><strong>0</strong><span>public snapshots</span></div>
+          <div><strong>0</strong><span>authorized public reports</span></div>
+          <div><strong>—</strong><span>public observation period</span></div>
+        </div>
+      </section>
+
+      <section class="index-section" aria-labelledby="method-title">
+        <div class="section-head"><div><p class="eyebrow">METHODOLOGY</p><h2 id="method-title">Facts, declarations and interpretations stay separate.</h2></div></div>
+        <div class="engine-grid">
+          <article><b>01</b><h3>Evidence</h3><p>Inventories, normalizes and identifies the origin of each observation. Source text remains in memory.</p></article>
+          <article><b>02</b><h3>Correlation</h3><p>Applies deterministic, inspectable rules. It does not query private data or infer authorship.</p></article>
+          <article><b>03</b><h3>Hypothesis</h3><p>Keeps alternative explanations and limitations next to every interpretation.</p></article>
+          <article><b>04</b><h3>Timeline</h3><p>Compares saved or imported snapshots. It describes change without claiming causation.</p></article>
+          <article><b>05</b><h3>Reports</h3><p>Builds HTML, Markdown, JSON and watermarked PDF locally with identifiers and an integrity hash.</p></article>
+          <article><b>06</b><h3>Publication</h3><p>Publishes only content explicitly authorized for the public catalog; local evidence stays local.</p></article>
+        </div>
+      </section>
+
+      <section class="index-section" aria-labelledby="api-title">
+        <div class="section-head"><div><p class="eyebrow">OPTIONAL STARFALL WORKER</p><h2 id="api-title">Public lookups, only when you ask.</h2></div></div>
+        <div class="api-grid">
+          <div>
+            <p class="muted">The free local analysis works without this Worker. The optional Worker is used only for public repository metadata and public dependency advisories. It never receives source files, repository tokens, email addresses or private dependency lists.</p>
+            <button id="api-capabilities" class="secondary" type="button">Check API capabilities</button>
+            <p id="api-status" role="status" class="fine">No call made from this page.</p>
+            <div id="api-capabilities-data" class="api-output"></div>
+          </div>
+          <div class="api-panel">
+            <p class="eyebrow">PUBLIC REPOSITORY METADATA</p>
+            <p class="fine">Uses only the public repository URL in the field above. No file is sent.</p>
+            <button id="api-metadata" class="secondary" type="button" disabled>Consult public metadata</button>
+            <div id="api-metadata-result" class="api-output" aria-live="polite"></div>
+            <form id="api-advisory">
+              <p class="eyebrow">PUBLIC DEPENDENCY ADVISORY LOOKUP</p>
+              <label>Ecosystem
+                <select name="ecosystem"><option>PyPI</option><option>npm</option><option>Go</option><option>crates.io</option><option>Maven</option><option>NuGet</option><option>RubyGems</option><option>Packagist</option><option>Pub</option></select>
+              </label>
+              <label>Public package<input name="name" maxlength="160" required></label>
+              <label>Version<input name="version" maxlength="100" required></label>
+              <label class="check"><input type="checkbox" required> I confirm this is a public package coordinate and understand that no advisory result does not certify security.</label>
+              <button class="secondary" type="submit">Consult advisories</button>
+            </form>
+            <div id="api-results" class="api-output" aria-live="polite"></div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="area" data-area="field-notes" hidden>
+      <div class="page-head">
+        <p class="eyebrow">02 — FIELD NOTES</p>
+        <h1>How to read an indicator.</h1>
+        <p class="lede">Editorial notes about evidence, uncertainty and the limits of repository analysis. These are methodology essays, not findings about any project.</p>
+      </div>
+      <div class="notes-grid">
+        <article class="note">
+          <p class="eyebrow">NOTE 01 · EPISTEMIC STATES</p>
+          <h2>Observed is not the same as declared.</h2>
+          <p><strong>OBSERVED</strong> means a fact was visible in the evaluated inventory or metadata, such as a file path or a returned timestamp. <strong>DECLARED</strong> means a document claims something, such as a governance policy or security process.</p>
+          <p><strong>INFERRED</strong> marks a cautious interpretation built from evidence. <strong>INCONCLUSIVE</strong> means evidence exists but cannot support a score. <strong>NOT_ASSESSED</strong> means the necessary input was absent.</p>
+          <p>A missing policy file does not prove that no policy exists. A policy file does not prove that the policy is followed.</p>
+        </article>
+        <article class="note">
+          <p class="eyebrow">NOTE 02 · MAINTENANCE</p>
+          <h2>Quiet is not the same as abandoned.</h2>
+          <p>Days since the last public push are easy to measure and easy to misread. A finished library, a stable specification or a project maintained through reviewed pull requests can remain quiet for months.</p>
+          <p>Starfall therefore treats maintenance recency as a limited indicator. It does not call a project abandoned, and it does not treat popularity, commit volume or merge rate as proof of quality.</p>
+        </article>
+        <article class="note">
+          <p class="eyebrow">NOTE 03 · STATIC EVIDENCE</p>
+          <h2>Reading text is not executing code.</h2>
+          <p>Starfall reads supported files as text inside the browser. It never installs submitted dependencies, runs build scripts, imports project modules, deserializes model artifacts or opens notebooks.</p>
+          <p>Text can still influence what the interface displays, so every displayed value is escaped. Model artifacts are recognized by path and extension only; their contents are never loaded.</p>
+        </article>
+        <article class="note">
+          <p class="eyebrow">NOTE 04 · COMPARISON</p>
+          <h2>A delta is a description, not a verdict.</h2>
+          <p>When two snapshots use the same methodology and scope, Starfall can show how indicators and coverage moved. It cannot say that a release caused the movement.</p>
+          <p>A new file may make a module more conclusive. A methodology change may make scores incomparable. An imported snapshot without source text may limit text-dependent modules. Those conditions are shown with the comparison.</p>
+        </article>
+        <article class="note">
+          <p class="eyebrow">NOTE 05 · NO AI REQUIRED</p>
+          <h2>Deterministic rules before generative claims.</h2>
+          <p>The free analysis does not require an LLM or GPU. Each indicator comes from a named rule over visible inputs. It never claims AI authorship from writing style and never announces a zero-day vulnerability from heuristics.</p>
+          <p>Where a module needs external evidence, such as vulnerability advisories or dependency licenses, it reports that limitation instead of filling the gap with a guess.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="area" data-area="requests" hidden>
+      <div class="page-head">
+        <p class="eyebrow">03 — REQUESTS</p>
+        <h1>Request a custom evaluation.</h1>
+        <p class="lede">This sprint prepares the request flow and its local simulated outbox. No email is sent, no payment is charged and remote report intake remains disabled until separately approved.</p>
+      </div>
+      <div class="request-grid">
+        <form id="request-form" class="panel" novalidate>
+          <p class="notice"><strong>Simulation only.</strong> Submitting stores a structured request in this browser's IndexedDB outbox. Nothing leaves this device.</p>
+          <label>Public repository URL
+            <input name="repositoryUrl" type="url" placeholder="https://github.com/owner/repository" required>
+          </label>
+          <label>Contact email for the simulated delivery
+            <input name="email" type="email" autocomplete="email" placeholder="you@example.org" required>
+          </label>
+          <fieldset>
+            <legend>Additional modules</legend>
+            <div id="request-modules" class="check-grid"></div>
+          </fieldset>
+          <label class="check"><input name="reportConsent" type="checkbox" required> I consent to the minimum processing needed to prepare and deliver the requested report. <span class="muted">(Required for delivery.)</span></label>
+          <label class="check"><input name="commercialConsent" type="checkbox"> I separately consent to receive commercial communications. <span class="muted">(Optional; refusing does not block the report.)</span></label>
+          <button class="primary" type="submit">Store simulated request</button>
+          <p id="request-status" role="status" class="fine"></p>
+        </form>
+        <div class="panel">
+          <p class="eyebrow">SIMULATED OUTBOX</p>
+          <h2>No external delivery.</h2>
+          <p class="muted">Records below exist only in this browser. The live Worker reports <code>503</code> for report intake while disabled, and this page does not call that endpoint.</p>
+          <div id="request-outbox" class="outbox"><p class="muted">Loading local outbox…</p></div>
+          <button id="outbox-export" class="secondary" type="button">Export local outbox JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="area" data-area="signals" hidden>
+      <div class="page-head">
+        <p class="eyebrow">04 — SIGNALS</p>
+        <h1>Changes worth a closer look.</h1>
+        <p class="lede">Signals are reserved for changes supported by authorized public evidence. No public signal feed is connected in this build, so no synthetic event is shown as real.</p>
+      </div>
+      <div class="panel empty-state">
+        <span class="badge not-assessed">NO PUBLIC FEED CONNECTED</span>
+        <h2>Nothing is published here yet.</h2>
+        <p>The local analyzer can compare two snapshots in Reports. Publishing a public signal requires an authorized report, a documented evidence reference and an explicit release decision. None of those conditions is met by a local or synthetic analysis.</p>
+        <a class="button secondary" href="#/reports">Open local comparison</a>
+      </div>
+      <div class="catalog-grid compact">
+        <article class="catalog-card"><p class="eyebrow">PLANNED SIGNAL · RELEASE</p><h3>Provenance evidence changed</h3><p>A new signing declaration, attestation or SBOM appears between two comparable public snapshots.</p></article>
+        <article class="catalog-card"><p class="eyebrow">PLANNED SIGNAL · GOVERNANCE</p><h3>Review policy changed</h3><p>Ownership, security or review documentation changes in a documented release.</p></article>
+        <article class="catalog-card"><p class="eyebrow">PLANNED SIGNAL · MAINTENANCE</p><h3>Support window changed</h3><p>A supported-version policy changes for a release series. Age alone is not a signal.</p></article>
+      </div>
+    </section>
+
+    <section class="area" data-area="reports" hidden>
+      <div class="page-head compact-head">
+        <p class="eyebrow">05 — REPORTS</p>
+        <h1>Results, comparisons and exports.</h1>
+        <p class="lede">Everything on this page is generated locally. Only explicit exports or opt-in local history persist anything.</p>
+      </div>
+
+      <section id="results" hidden>
+        <div id="inventory"></div>
+        <div class="section-head"><div><p class="eyebrow">EVIDENCE REPORTS</p><h2>Progressive results</h2></div><span id="report-meta" class="badge"></span></div>
+        <div id="module-results" class="report-grid"></div>
+        <div id="export-bar" class="export-bar" hidden>
+          <label class="inline-select">Presentation profile
+            <select id="profile">
+              <option value="engineering">Engineering</option>
+              <option value="executive">Executive</option>
+              <option value="governance">Governance</option>
+              <option value="release-comparison">Release Comparison</option>
+            </select>
+          </label>
+          <div class="actions">
+            <button id="pdf" class="primary" type="button">Download PDF</button>
+            <button id="html" class="secondary" type="button">Export HTML</button>
+            <button id="markdown" class="secondary" type="button">Export Markdown</button>
+            <button id="json" class="secondary" type="button">Export report JSON</button>
+            <button id="save" class="secondary" type="button">Save local history</button>
+            <button id="snapshot-export" class="secondary" type="button">Export snapshot JSON</button>
+          </div>
+          <p id="export-note" class="fine"></p>
+        </div>
+      </section>
+
+      <section class="history-section" aria-labelledby="history-title">
+        <div class="section-head"><div><p class="eyebrow">LOCAL HISTORY</p><h2 id="history-title">Saved in this browser only.</h2></div><button id="history-refresh" class="secondary" type="button">Refresh</button></div>
+        <p class="muted">Saved reports omit source text and contain structured evidence, indicators and hashes. Clear this browser's site data to remove them.</p>
+        <div id="history-list" class="history-list"><p class="muted">No local history loaded.</p></div>
+      </section>
+
+      <section class="history-section" aria-labelledby="compare-title">
+        <div class="section-head"><div><p class="eyebrow">HISTORICAL ANALYSIS</p><h2 id="compare-title">Compare two snapshots.</h2></div></div>
+        <div class="compare-controls">
+          <label>Prior report<select id="prior-select"><option value="">Select a saved or imported report</option></select></label>
+          <label>Current report<select id="current-select"><option value="">Select a saved or imported report</option></select></label>
+          <div class="actions">
+            <button id="compare-run" class="primary" type="button">Compare selected</button>
+            <button id="compare-example" class="secondary" type="button">Load synthetic pair</button>
+          </div>
+        </div>
+        <div class="actions import-compare">
+          <label class="file-button">Import prior report/snapshot<input id="prior-file" type="file" accept="application/json,.json"></label>
+          <label class="file-button">Import current report/snapshot<input id="current-file" type="file" accept="application/json,.json"></label>
+        </div>
+        <p id="compare-status" role="status" class="fine">Only local data is compared. Synthetic examples are always labelled.</p>
+        <div id="comparison" class="comparison" hidden></div>
+      </section>
+    </section>
   </main>
-  <footer><div class="brand"><span class="mark">✦</span> STARFALL OBSERVATORY</div><div><a href="https://graomelo.github.io/3lowball-arena/" target="_blank" rel="noopener noreferrer">3lowball</a><a href="#">Starfall Index</a><a href="#">Signals</a><a href="#">Field Notes</a></div><p>Local build · no commercial deployment</p></footer>
-</body></html>
+
+  <footer class="site-footer">
+    <div class="brand"><span class="mark" aria-hidden="true">✦</span> STARFALL OBSERVATORY</div>
+    <p>Evidence that cuts through. Local-first analysis; no paid service required.</p>
+    <div class="footer-links"><a href="#/index">Index</a><a href="#/field-notes">Field Notes</a><a href="#/requests">Requests</a><a href="#/signals">Signals</a><a href="#/reports">Reports</a></div>
+  </footer>
+</body>
+</html>
